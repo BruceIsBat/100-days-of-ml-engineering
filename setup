@@ -1,0 +1,64 @@
+#!/bin/bash
+
+# ==========================================
+# 100 Days of AI Engineering - Structure Only
+# ==========================================
+
+PROJECT_NAME="100-days-of-ml-engineering"
+
+echo "🚀 Setting up infrastructure for $PROJECT_NAME..."
+
+# 1. Create/Enter Main Directory
+mkdir -p "$PROJECT_NAME"
+cd "$PROJECT_NAME" || exit
+
+# 2. Initialize Git (Safe check)
+if [ ! -d ".git" ]; then
+    git init -b main
+    echo "✅ Git initialized."
+else
+    echo "ℹ️  Git already initialized."
+fi
+
+# 3. Create .gitignore
+# This prevents you from accidentally pushing 1GB CSV files later.
+cat <<EOT > .gitignore
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.venv
+env/
+venv/
+.wslconfig
+
+# Data (Never push large CSVs!)
+*.csv
+*.parquet
+*.pkl
+data/
+
+# IDE & System
+.vscode/
+.idea/
+.DS_Store
+EOT
+echo "✅ .gitignore configured."
+
+# 4. Create Directory Structure (Phases)
+mkdir -p 01_python_foundations
+mkdir -p 02_modern_data_stack
+mkdir -p 03_ml_pipelines
+mkdir -p resources
+echo "✅ Folders created."
+
+# 5. Create Placeholder Files
+touch 01_python_foundations/.gitkeep
+touch 02_modern_data_stack/.gitkeep
+touch 03_ml_pipelines/.gitkeep
+touch requirements.txt
+
+echo ""
+echo "-------------------------------------------"
+echo "🎉 Structure Complete!"
+echo "-------------------------------------------"
