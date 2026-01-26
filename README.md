@@ -1,6 +1,6 @@
 # 100 Days of ML Engineering: From Script to System 🚀
 
-![Status](https://img.shields.io/badge/Status-Day%2000-blue) 
+![Status](https://img.shields.io/badge/Status-Day%2001-green) 
 ![Focus](https://img.shields.io/badge/Focus-High%20Performance-orange)
 
 > **The Mission:** Work that isn’t visible doesn't exist.
@@ -27,7 +27,7 @@ I am moving beyond legacy tools to focus on the high-performance stack of the fu
 | Day | Topic | Engineering Concept | Status |
 | :--- | :--- | :--- | :--- |
 | **00** | The Reboot | Defining the High-Performance Stack | ✅ Done |
-| **01** | Python Baseline | Benchmarking Loops vs. Iterator Pattern | ⏳ Upcoming |
+| **01** | Python Baseline | Benchmarking Loops vs. Iterator Pattern | ✅ Done |
 | **02** | Vectorization | SIMD & Memory Layouts (NumPy) | ⏳ Upcoming |
 | **05** | The Polars Shift | Lazy Evaluation vs. Eager Execution | ⏳ Upcoming |
 
@@ -57,7 +57,7 @@ I use **`uv`** for blazing fast dependency management.
 
 ```bash
 # 1. Clone the repo
-git clone [https://github.com/Kejhia/100-days-of-ml-engineering.git](https://github.com/Kejhia/100-days-of-ml-engineering.git)
+git clone [https://github.com/BruceIsBat/100-days-of-ml-engineering.git](https://github.com/BruceIsBat/100-days-of-ml-engineering.git)
 cd 100-days-of-ml-engineering
 
 # 2. Create Virtual Environment

@@ -11,6 +11,7 @@ venv/
 *.csv
 *.parquet
 *.pkl
+.log
 data/
 
 # IDE & System
