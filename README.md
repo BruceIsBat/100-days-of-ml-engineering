@@ -1,6 +1,6 @@
 # 100 Days of ML Engineering: From Script to System 🚀
 
-![Status](https://img.shields.io/badge/Status-Day%2002-green) 
+![Status](https://img.shields.io/badge/Status-Day%2004-green) 
 ![Focus](https://img.shields.io/badge/Focus-High%20Performance-orange)
 
 > **The Mission:** Work that isn’t visible doesn't exist.
@@ -36,6 +36,8 @@ I am moving beyond legacy tools to focus on the high-performance stack of the fu
 | **00** | **The Reboot** | Defining the High-Performance Stack & Directory Setup. | ✅ Done |
 | **01** | **Python Baseline** | Benchmarking raw Python loops to establish the "slow" baseline. Understanding RAM overhead (28 bytes/int). | ✅ Done |
 | **02** | **Vectorization** | Replacing loops with **NumPy** broadcasting. Understanding **SIMD** and Contiguous Memory Layouts. | ✅ Done |
+| **03** | **JIT Compilation** | Using **Numba** to compile Python functions to machine code (beating NumPy at its own game). | ✅ Done |
+| **04** | **Memory Efficiency** | Using **Generators (yield)** to process infinite data with 0MB RAM (Lazy Evaluation). | ✅ Done |
 | **05** | **The Polars Shift** | Implementing **Lazy Evaluation** to handle datasets larger than RAM. | ⏳ Upcoming |
 | **10** | **Data Cleaning** | Building robust cleaning pipelines that don't crash in production. | ⏳ Upcoming |
 
@@ -93,4 +95,4 @@ source env/bin/activate  # On Windows: env\Scripts\activate
 
 # 3. Install Dependencies
 pip install uv
-uv pip install numpy pandas matplotlib
+uv pip install numpy pandas matplotlib psutil numba
