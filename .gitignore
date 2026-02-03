@@ -13,6 +13,8 @@ venv/
 *.pkl
 .log
 data/
+speed_test/
+
 
 # IDE & System
 .vscode/
